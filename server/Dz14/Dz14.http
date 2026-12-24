@@ -1,0 +1,6 @@
+@Dz14_HostAddress = http://localhost:5133
+
+GET {{Dz14_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
